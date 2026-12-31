@@ -1,0 +1,46 @@
+title: Brian Budge
+description: >-
+  Performance, parallelism and graphics: notes on dispenso, papers, and
+  performance problems worth writing up.
+url: "https://graphicsman.github.io"
+baseurl: ""
+author:
+  name: Brian Budge
+
+# Posts live under their category: /dispenso/2027/01/dispenso-2-0/.
+permalink: /:categories/:year/:month/:title/
+
+feed:
+  categories:
+    - dispenso
+
+remote_theme: jekyll/minima@4de322363fca5927e6f4012cb94f6dad69ab5e6c
+plugins:
+  - jekyll-remote-theme
+  - jekyll-feed
+  - jekyll-seo-tag
+
+markdown: kramdown
+# The excerpt on the home page ends at this marker (default: the first paragraph).
+excerpt_separator: "<!--more-->"
+kramdown:
+  syntax_highlighter: rouge
+
+minima:
+  skin: dark
+  date_format: "%B %-d, %Y"
+  show_excerpts: true
+  nav_pages:
+    - dispenso.md
+    - about.md
+  social_links:
+    - title: GitHub
+      icon: github
+      url: "https://github.com/graphicsMan"
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - README.md
+  - make_card.py
