@@ -37,6 +37,9 @@ minima:
     - title: GitHub
       icon: github
       url: "https://github.com/graphicsMan"
+    - title: Bluesky
+      icon: bluesky
+      url: "https://bsky.app/profile/brianbudge.bsky.social"
 
 exclude:
   - Gemfile
